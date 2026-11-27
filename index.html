@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e21d38">
+  <meta name="description" content="LEVIS GAMES — a sharp, red-and-white browser game hub with original mini-games.">
+  <title>LEVIS GAMES — Play sharp</title>
+  <link rel="icon" href="assets/levis-games-mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-rail" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="LEVIS GAMES home">
+      <img src="assets/levis-games-mark.svg" alt="" class="brand-mark">
+      <span class="brand-lockup"><strong>LEVIS</strong><small>GAMES</small></span>
+    </a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="#play">PLAY</a>
+      <a href="#about">ABOUT</a>
+      <a class="nav-pill" href="https://github.com/leviathancoder/LEVIS-GAMES" target="_blank" rel="noreferrer">SOURCE ↗</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section-wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse-dot"></span> BROWSER ARCADE / V.01</p>
+        <h1 id="hero-title">PLAY<br><em>SHARP.</em></h1>
+        <p class="hero-lede">A growing shelf of fast, original browser games — built for a quick hit, a rematch, and a little bragging rights.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#play">ENTER THE ARCADE <span>↓</span></a>
+          <p class="hero-note">No accounts. No downloads.<br>Just press play.</p>
+        </div>
+      </div>
+      <div class="hero-board" aria-label="LEVIS GAMES arcade status">
+        <div class="board-topline"><span>LIVE BOARD</span><span>27 NOV 2026</span></div>
+        <div class="board-score"><span>04</span><strong>ORIGINAL<br>ARCADES</strong></div>
+        <div class="board-mark">LG<span>/</span>01</div>
+        <div class="board-footer"><span>RED TEAM</span><span>READY</span></div>
+      </div>
+    </section>
+
+    <section class="section-wrap arcade" id="play" aria-labelledby="play-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SELECT A CARTRIDGE</p>
+          <h2 id="play-title">THE ARCADE</h2>
+        </div>
+        <p class="section-aside">Four original mini-games inspired by familiar browser genres. Same adrenaline, new names, new rules.</p>
+      </div>
+
+      <div class="game-grid">
+        <article class="game-card card-runner">
+          <div class="card-art art-runner"><span class="art-label">01</span><span class="art-icon">↗</span><div class="track-lines"></div></div>
+          <div class="card-content">
+            <div class="card-meta"><span>ENDLESS RUNNER</span><span>1—3 PLAYERS</span></div>
+            <h3>TRACK//SHIFT</h3>
+            <p>Slide between lanes, clear barriers, and keep your streak alive as the redline gets faster.</p>
+            <button class="button button-card launch-game" data-game="runner">PLAY TRACK//SHIFT <span>→</span></button>
+          </div>
+        </article>
+
+        <article class="game-card card-time">
+          <div class="card-art art-time"><span class="art-label">02</span><span class="art-icon">◼</span><div class="time-grid"></div></div>
+          <div class="card-content">
+            <div class="card-meta"><span>TACTICAL PUZZLE</span><span>1 PLAYER</span></div>
+            <h3>STILLFRAME</h3>
+            <p>Motion is the clock. Move with intention, reach the exit, and freeze the room when you need a breath.</p>
+            <button class="button button-card launch-game" data-game="stillframe">PLAY STILLFRAME <span>→</span></button>
+          </div>
+        </article>
+
+        <article class="game-card card-bike">
+          <div class="card-art art-bike"><span class="art-label">03</span><span class="art-icon">⌁</span><div class="bike-hill"></div></div>
+          <div class="card-content">
+            <div class="card-meta"><span>STUNT TIME TRIAL</span><span>1 PLAYER</span></div>
+            <h3>REDLINE RALLY</h3>
+            <p>Throttle across a hand-drawn dirt track, balance your landing, and beat your own best time.</p>
+            <button class="button button-card launch-game" data-game="bike">PLAY REDLINE RALLY <span>→</span></button>
+          </div>
+        </article>
+
+        <article class="game-card card-blocks">
+          <div class="card-art art-blocks"><span class="art-label">04</span><span class="art-icon">▦</span><div class="block-stack"><i></i><i></i><i></i><i></i></div></div>
+          <div class="card-content">
+            <div class="card-meta"><span>BUILD PUZZLE</span><span>1 PLAYER</span></div>
+            <h3>BLOCK//BUILD</h3>
+            <p>Match the blueprint one square at a time. Clean placement wins; random stacking does not.</p>
+            <button class="button button-card launch-game" data-game="blocks">PLAY BLOCK//BUILD <span>→</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-wrap about" id="about" aria-labelledby="about-title">
+      <div class="about-stamp">LG<br><span>001</span></div>
+      <div class="about-copy">
+        <p class="eyebrow">THE HOUSE RULES</p>
+        <h2 id="about-title">ORIGINAL<br><em>BY DESIGN.</em></h2>
+        <p>LEVIS GAMES is a small browser arcade with a clear rule: make the loop feel familiar, but make the game itself ours. These four launch titles use original code, procedural shapes, and a red/white visual system so the repo stays lightweight, remixable, and easy to run.</p>
+        <div class="about-lines"><span>01 / NO COPY-PASTE BUILDS</span><span>02 / NO TRACKERS</span><span>03 / PLAY INSTANTLY</span></div>
+      </div>
+      <div class="about-specs">
+        <div><b>STACK</b><span>HTML / CSS / CANVAS</span></div>
+        <div><b>STATUS</b><span>OPEN WORK IN PROGRESS</span></div>
+        <div><b>BRAND</b><span>RED / WHITE / INK</span></div>
+      </div>
+    </section>
+
+    <section class="section-wrap source-strip" aria-labelledby="source-title">
+      <div>
+        <p class="eyebrow">PLAY THE ORIGINALS</p>
+        <h2 id="source-title">FAMILIAR GENRES.<br>DIFFERENT GAMES.</h2>
+      </div>
+      <div class="source-copy">
+        <p>The launch set nods to the kinds of games people already love, without bundling their proprietary code, names, or artwork. Want the real thing? Use the official links below.</p>
+        <div class="source-links">
+          <a href="https://subwaysurfers.com/" target="_blank" rel="noreferrer">SUBWAY SURFERS ↗</a>
+          <a href="https://superhotgame.com/" target="_blank" rel="noreferrer">SUPERHOT ↗</a>
+          <a href="https://motox3m2.io/" target="_blank" rel="noreferrer">MOTO X3M ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <span>© 2026 LEVIS GAMES</span>
+    <span>BUILT IN THE OPEN / PLAYED IN THE BROWSER</span>
+    <a href="SOURCES.md">SOURCES + ATTRIBUTION</a>
+  </footer>
+
+  <div class="game-modal" id="game-modal" aria-hidden="true">
+    <div class="game-window" role="dialog" aria-modal="true" aria-labelledby="game-title">
+      <div class="game-window-head">
+        <div><span class="eyebrow" id="game-kicker">NOW PLAYING</span><h2 id="game-title">GAME</h2></div>
+        <button class="close-game" id="close-game" aria-label="Close game">×</button>
+      </div>
+      <div class="game-window-info">
+        <p id="game-instructions"></p>
+        <div class="game-stats" id="game-stats">READY</div>
+      </div>
+      <div class="canvas-shell">
+        <canvas id="game-canvas" width="960" height="540"></canvas>
+        <div class="canvas-toast" id="canvas-toast">PRESS START TO DROP IN</div>
+      </div>
+      <div class="game-controls">
+        <button class="button button-dark" id="start-game">START GAME <span>↗</span></button>
+        <span id="control-note">Keyboard controls</span>
+        <button class="button button-quiet" id="reset-game">RESET</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

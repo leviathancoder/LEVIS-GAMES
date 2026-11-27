@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-labelledby="title desc">
+  <title id="title">LEVIS GAMES mark</title>
+  <desc id="desc">A red square with a white angular LG monogram.</desc>
+  <rect width="80" height="80" fill="#e21d38"/>
+  <path d="M17 19h10v32h20v10H17zm29 0h18v10H56v22h8v10H46V19z" fill="#fffdf9"/>
+  <path d="M44 41h21v10H44z" fill="#171719"/>
+</svg>
