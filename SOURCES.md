@@ -4,7 +4,9 @@ LEVIS GAMES uses familiar browser-game genres as inspiration, but the local game
 
 ## Official references
 
+- [Eaglercraft browser play](https://eaglercraft.com/play) — external browser-play destination for the Eaglercraft community project. LEVIS GAMES links out rather than copying the client or protected assets.
 - [Subway Surfers](https://subwaysurfers.com/) — official site; the local TRACK//SHIFT game is an original lane-runner with different naming, visuals, and code.
+- [Geometry Dash](https://geometrydash.com/) — official RobTop Games site with a browser demo; LEVIS GAMES links to the official destination rather than bundling a clone.
 - [SUPERHOT](https://superhotgame.com/) — official site; the local STILLFRAME game uses an original freeze-when-stationary puzzle loop without SUPERHOT branding or assets.
 - [Moto X3M](https://motox3m2.io/) — official game page; the local REDLINE RALLY game is an original canvas time trial with different visuals, code, and track design.
 

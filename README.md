@@ -7,6 +7,8 @@ A red-and-white browser arcade with four original mini-games:
 - **REDLINE RALLY** — procedural dirt-track time trial with throttle and balance.
 - **BLOCK//BUILD** — click-to-build puzzle that asks you to match a blueprint.
 
+The arcade also includes a **Web Games** shelf linking to Eaglercraft, Subway Surfers, Geometry Dash, SUPERHOT, and Moto X3M. Those buttons open the games at their official or established web destinations; proprietary HTML, code, and assets are not copied into this repository.
+
 The project is intentionally lightweight: plain HTML, CSS, and Canvas JavaScript with no build step, external runtime packages, trackers, or accounts.
 
 ## Run locally
